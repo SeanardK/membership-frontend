@@ -1,6 +1,17 @@
-# Nuxt Minimal Starter
+# Membership System Frontend
+
+A modern membership management system frontend built with Nuxt.js, providing user authentication, profile management, and membership features.
+
+## Related Projects
+
+- **Backend API**: [membership-backend](https://github.com/SeanardK/membership-backend) - GoLang API server handling authentication, user management, and membership operations
+
+## About
+
+This frontend application works in conjunction with the membership backend to provide a complete membership management solution. Built with Nuxt 4 and Vue 3 for optimal performance and developer experience.
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+
 
 ## Setup
 
